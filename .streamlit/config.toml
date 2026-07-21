@@ -1,0 +1,6 @@
+# Transformers uses lazy imports for many optional vision models. Streamlit's
+# source watcher probes those modules and emits repeated torchvision errors,
+# even though this app only uses text embeddings. Disable auto-reload to avoid
+# that unnecessary probing.
+[server]
+fileWatcherType = "none"
